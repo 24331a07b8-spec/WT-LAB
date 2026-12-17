@@ -1,0 +1,30 @@
+body {
+    background-color: lightpink;
+    background-image: linear-gradient(
+        to right, lightpink, lightblue
+    );
+}
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+p {
+    color: green;
+    font-size: 20px;
+}
+a:link {
+    color: blue;
+    text-decoration: none;
+    background-color: white;
+    padding: 10px;
+}
+a:visited {
+    color: purple;
+}
+a:hover {
+    color: white;
+    background-color: darkblue;
+}
+a:active {
+    color: red;
+}
